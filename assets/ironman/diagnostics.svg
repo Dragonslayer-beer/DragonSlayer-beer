@@ -34,7 +34,7 @@
 <rect width="1200" height="500" fill="url(#dgHex)"/>
 <text x="40" y="52"><tspan class="d" font-size="30" fill="#F7C548" letter-spacing="3">SUIT DIAGNOSTICS</tspan><tspan class="m" font-size="14" fill="#8A94A6" letter-spacing="1.5">   //  LIVE TELEMETRY · GITHUB</tspan></text>
 <circle cx="954" cy="47" r="4.5" fill="#7DF9FF" style="animation:blink 1.6s step-end infinite"/>
-<text class="m" x="1160" y="52" font-size="13" fill="#7DF9FF" text-anchor="end" letter-spacing="1">SYNCED 2026-12-31 UTC</text>
+<text class="m" x="1160" y="52" font-size="13" fill="#7DF9FF" text-anchor="end" letter-spacing="1">SYNCED 2027-01-01 UTC</text>
 <path d="M40 72H1160" stroke="#1E2633"/>
 <rect x="40" y="71" width="120" height="3" fill="#C1121F"/>
 <text class="m" x="40" y="108" font-size="12" fill="#8A94A6" letter-spacing="1">POWER DISTRIBUTION · TOP LANGUAGES</text>
@@ -139,21 +139,23 @@
 <text class="d" x="1122" y="341" font-size="18" fill="#7DF9FF" text-anchor="middle">66</text></g>
 <text class="m" x="620" y="400" font-size="12" fill="#8A94A6" letter-spacing="1">FLIGHT LOG · CONTRIBUTIONS PER YEAR  (* = so far this year)</text>
 <path d="M620 460H1160" stroke="#1E2633"/>
-<rect x="657" y="458" width="58" height="2" fill="url(#bar)" style="transform-origin:657px 460px;animation:growY .8s ease-out 0.8s both"/>
-<text class="m" x="686" y="453" font-size="11" fill="#E8EDF2" text-anchor="middle">1</text>
-<text class="m" x="686" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2020</text><rect x="725" y="458" width="58" height="2" fill="url(#bar)" style="transform-origin:725px 460px;animation:growY .8s ease-out 0.88s both"/>
-<text class="m" x="754" y="453" font-size="11" fill="#E8EDF2" text-anchor="middle">31</text>
-<text class="m" x="754" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2021</text><rect x="793" y="448.92" width="58" height="11.08" fill="url(#bar)" style="transform-origin:793px 460px;animation:growY .8s ease-out 0.96s both"/>
-<text class="m" x="822" y="443.92" font-size="11" fill="#E8EDF2" text-anchor="middle">255</text>
-<text class="m" x="822" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2022</text><rect x="861" y="448.23" width="58" height="11.77" fill="url(#bar)" style="transform-origin:861px 460px;animation:growY .8s ease-out 1.04s both"/>
-<text class="m" x="890" y="443.23" font-size="11" fill="#E8EDF2" text-anchor="middle">271</text>
-<text class="m" x="890" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2023</text><rect x="929" y="445.06" width="58" height="14.94" fill="url(#bar)" style="transform-origin:929px 460px;animation:growY .8s ease-out 1.12s both"/>
-<text class="m" x="958" y="440.06" font-size="11" fill="#E8EDF2" text-anchor="middle">344</text>
-<text class="m" x="958" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2024</text><rect x="997" y="444.41" width="58" height="15.59" fill="url(#bar)" style="transform-origin:997px 460px;animation:growY .8s ease-out 1.2s both"/>
-<text class="m" x="1026" y="439.41" font-size="11" fill="#E8EDF2" text-anchor="middle">359</text>
-<text class="m" x="1026" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2025</text><rect x="1065" y="418" width="58" height="42" fill="url(#barNow)" style="transform-origin:1065px 460px;animation:growY .8s ease-out 1.28s both"/>
-<text class="m" x="1094" y="413" font-size="11" fill="#7DF9FF" text-anchor="middle">967</text>
-<text class="m" x="1094" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2026*</text>
+<rect x="623" y="458" width="58" height="2" fill="url(#bar)" style="transform-origin:623px 460px;animation:growY .8s ease-out 0.8s both"/>
+<text class="m" x="652" y="453" font-size="11" fill="#E8EDF2" text-anchor="middle">1</text>
+<text class="m" x="652" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2020</text><rect x="691" y="458" width="58" height="2" fill="url(#bar)" style="transform-origin:691px 460px;animation:growY .8s ease-out 0.88s both"/>
+<text class="m" x="720" y="453" font-size="11" fill="#E8EDF2" text-anchor="middle">31</text>
+<text class="m" x="720" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2021</text><rect x="759" y="448.92" width="58" height="11.08" fill="url(#bar)" style="transform-origin:759px 460px;animation:growY .8s ease-out 0.96s both"/>
+<text class="m" x="788" y="443.92" font-size="11" fill="#E8EDF2" text-anchor="middle">255</text>
+<text class="m" x="788" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2022</text><rect x="827" y="448.23" width="58" height="11.77" fill="url(#bar)" style="transform-origin:827px 460px;animation:growY .8s ease-out 1.04s both"/>
+<text class="m" x="856" y="443.23" font-size="11" fill="#E8EDF2" text-anchor="middle">271</text>
+<text class="m" x="856" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2023</text><rect x="895" y="445.06" width="58" height="14.94" fill="url(#bar)" style="transform-origin:895px 460px;animation:growY .8s ease-out 1.12s both"/>
+<text class="m" x="924" y="440.06" font-size="11" fill="#E8EDF2" text-anchor="middle">344</text>
+<text class="m" x="924" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2024</text><rect x="963" y="444.41" width="58" height="15.59" fill="url(#bar)" style="transform-origin:963px 460px;animation:growY .8s ease-out 1.2s both"/>
+<text class="m" x="992" y="439.41" font-size="11" fill="#E8EDF2" text-anchor="middle">359</text>
+<text class="m" x="992" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2025</text><rect x="1031" y="418" width="58" height="42" fill="url(#bar)" style="transform-origin:1031px 460px;animation:growY .8s ease-out 1.28s both"/>
+<text class="m" x="1060" y="413" font-size="11" fill="#E8EDF2" text-anchor="middle">967</text>
+<text class="m" x="1060" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2026</text><rect x="1099" y="458" width="58" height="2" fill="url(#barNow)" style="transform-origin:1099px 460px;animation:growY .8s ease-out 1.36s both"/>
+<text class="m" x="1128" y="453" font-size="11" fill="#7DF9FF" text-anchor="middle">0</text>
+<text class="m" x="1128" y="476" font-size="11" fill="#8A94A6" text-anchor="middle">2027*</text>
 </g>
 <rect x="1" y="1" width="1198" height="498" rx="17" fill="none" stroke="url(#dgBd)" stroke-width="2" stroke-opacity=".9"/>
 <path d="M12 34V12H34M1166 12H1188V34M1188 466V488H1166M34 488H12V466" fill="none" stroke="#F7C548" stroke-width="2" stroke-opacity="0.85"/>
